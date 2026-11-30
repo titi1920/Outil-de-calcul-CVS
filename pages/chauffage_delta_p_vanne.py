@@ -4,7 +4,7 @@ from utils import widget_persistant, bouton_export_txt
 
 st.header("Calcul du delta P")
 nom_affaire = widget_persistant(st.text_input, "Nom du chantier :", "autorite_nom_affaire", "")
-nom_reseau = widget_persistant(st.text_input, "Nom du réseau :", "delta_p_vanne_nom_reseau", "")
+nom_reseau = widget_persistant(st.text_input, "Désignation de la vanne :", "delta_p_vanne_nom_reseau", "")
 st.subheader("Entrer le débit et le kvs")
 
 kvs = widget_persistant(st.number_input, "KVS (m³/h)", "delta_p_vanne_kvs", 4.0, step=1.0, format="%.0f")
