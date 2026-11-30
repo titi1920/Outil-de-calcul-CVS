@@ -30,7 +30,7 @@ def bouton_export_txt(titre_fichier, nom_affaire, nom_reseau,
         sections = [(None, entrees or {}, resultats or {})]
 
     texte = f"Chantier : {nom_affaire}\n"
-    texte += f"Réseau : {nom_reseau}\n"
+    texte += f"Désignation : {nom_reseau}\n"
     texte += f"Date : {maintenant.strftime('%d/%m/%Y %H:%M')}\n"
 
     for titre, ent, res in sections:
