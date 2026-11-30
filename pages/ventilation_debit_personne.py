@@ -7,7 +7,7 @@ nom_affaire = widget_persistant(st.text_input, "Nom du chantier :", "debit_perso
 nom_reseau = widget_persistant(st.text_input, "Nom du local :", "debit_personne_nom_reseau", "")
 st.subheader("Débit par personne et type de local")
 
-debit_personne = widget_persistant(st.selectbox, "Débit par personne", "debit_personne_debit_m2", list(M3_H_PAR_PERSONNE.keys())[0], options=list(M3_H_PAR_PERSONNE.keys()))
+debit_personne = widget_persistant(st.selectbox, "Débit par personne", "debit_personne_debit_personne", list(M3_H_PAR_PERSONNE.keys())[0], options=list(M3_H_PAR_PERSONNE.keys()))
 nombre_personne = widget_persistant(st.number_input, "Nombre de personne", "debit_personne_nombre_personne", 10.0, format="%.0f")
 surface_local = widget_persistant(st.number_input, "surface en m²", "debit_personne_surface_local", 100.0, format="%.1f")
 
