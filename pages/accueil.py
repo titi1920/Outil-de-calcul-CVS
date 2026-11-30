@@ -3,7 +3,7 @@ import base64
 from pathlib import Path
 
 st.markdown("<h1 style='text-align: center;'>Outils de calculs CVS</h1>", unsafe_allow_html=True)
-st.markdown("<h3 style='text-align: center;'>Choisis un calcul dans le menu de gauche.</h3>", unsafe_allow_html=True)
+st.markdown("<h3 style='text-align: center;'>Choisis un calcul dans le menu de gauche</h3>", unsafe_allow_html=True)
 
 DOSSIER = Path(__file__).parent.parent  # dossier où se trouve accueil.py
 
