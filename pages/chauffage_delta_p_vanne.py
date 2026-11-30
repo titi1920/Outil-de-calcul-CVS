@@ -2,10 +2,10 @@ import streamlit as st
 from calculs import calcul_deltapv100
 from utils import widget_persistant, bouton_export_txt
 
-st.header("Delta p d'une vanne")
+st.header("Calcul du delta P")
 nom_affaire = widget_persistant(st.text_input, "Nom du chantier :", "autorite_nom_affaire", "")
 nom_reseau = widget_persistant(st.text_input, "Nom du réseau :", "delta_p_vanne_nom_reseau", "")
-st.subheader("Calcul du delta p avec le débit et le kvs")
+st.subheader("Entrer le débit et le kvs")
 
 kvs = widget_persistant(st.number_input, "KVS (m³/h)", "delta_p_vanne_kvs", 4.0, step=1.0, format="%.0f")
 debit_m3_h = widget_persistant(st.number_input, "Débit (m³/h)", "delta_p_vanne_debit_m3_h", 0.8, step=0.001, format="%.3f")
