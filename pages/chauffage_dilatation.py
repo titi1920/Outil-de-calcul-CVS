@@ -4,7 +4,7 @@ from utils import widget_persistant, bouton_export_txt
 
 st.header("Dilatation linéique")
 nom_affaire = widget_persistant(st.text_input, "Nom du chantier :", "chauffage_dilatation_nom_affaire", "")
-nom_reseau = widget_persistant(st.text_input, "Nom du réseau :", "chauffage_dilatation_nom_reseau", "")
+nom_reseau = widget_persistant(st.text_input, "Nom ou numéro du tronçon :", "chauffage_dilatation_nom_reseau", "")
 st.subheader("Trouver la dilatation de la conduite")
 
 materiau = widget_persistant(st.selectbox, "Matériau", "chauffage_dilatation_materiau", list(COEFFICIENTS_DILATATION.keys())[0], options=list(COEFFICIENTS_DILATATION.keys()))
