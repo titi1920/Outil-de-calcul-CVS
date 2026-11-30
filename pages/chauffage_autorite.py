@@ -4,7 +4,7 @@ from utils import widget_persistant, bouton_export_txt
 
 st.header("Autorité d'une vanne")
 nom_affaire = widget_persistant(st.text_input, "Nom du chantier :", "autorite_nom_affaire", "")
-nom_reseau = widget_persistant(st.text_input, "Nom du réseau :", "autorite_nom_reseau", "")
+nom_reseau = widget_persistant(st.text_input, "Désignation de la vanne :", "autorite_nom_reseau", "")
 st.subheader("Viser entre 0.3 et 0.7")
 
 kvs = widget_persistant(st.number_input, "KVS (m³/h)", "autorite_kvs", 75.0, step=1.0, format="%.0f")
