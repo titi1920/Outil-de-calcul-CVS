@@ -7,8 +7,8 @@ nom_affaire = widget_persistant(st.text_input, "Nom du chantier :", "autorite_no
 nom_reseau = widget_persistant(st.text_input, "Désignation de la vanne :", "delta_p_vanne_nom_reseau", "")
 st.subheader("Entrer le débit et le kvs")
 
-kvs = widget_persistant(st.number_input, "KVS (m³/h)", "delta_p_vanne_kvs", 4.0, step=1.0, format="%.0f")
 debit_m3_h = widget_persistant(st.number_input, "Débit (m³/h)", "delta_p_vanne_debit_m3_h", 0.8, step=0.001, format="%.3f")
+kvs = widget_persistant(st.number_input, "KVS (m³/h)", "delta_p_vanne_kvs", 4.0, step=1.0, format="%.0f")
 
 if kvs > 0:
     delta_p = calcul_deltapv100(debit_m3_h, kvs)
@@ -20,8 +20,8 @@ else:
 bouton_export_txt(
     "Delta_P_vanne", nom_affaire, nom_reseau,
     entrees={
-        "KVS (m³/h)": kvs,
         "Débit (m³/h)": f"{debit_m3_h:.3f}",
+        "KVS (m³/h)": kvs,
     },
     resultats={
         "delta_p (kPa)": f"{delta_p:.3f}",
